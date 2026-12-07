@@ -4,14 +4,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="KUYAVERGE GRAPHIXS — Full-stack development, graphic design, and Blender 3D modeling portfolio." />
+
+  <meta
+    name="description"
+    content="KUYAVERGE GRAPHIXS — Full-stack development, graphic design, and Blender 3D modeling portfolio."
+  />
   <meta name="theme-color" content="#080b12" />
+
   <title>KUYAVERGE GRAPHIXS | Personal Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- WEBSITE FAVICON -->
+  <link rel="icon" type="image/jpeg" href="./img/logo.jpg" />
+  <link rel="shortcut icon" type="image/jpeg" href="./img/logo.jpg" />
 
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="./styles.css" />
 </head>
 
@@ -23,7 +37,14 @@
     <span class="brand-name">KUYAVERGE <b>GRAPHIXS</b></span>
   </a>
 
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Toggle navigation"
+    aria-expanded="false"
+    aria-controls="nav"
+  >☰</button>
 
   <nav class="nav" id="nav">
     <a class="active" href="#home">Home</a>
@@ -54,7 +75,7 @@
       </div>
 
       <h1>
-        DESIGN THAT<br>
+        DESIGN THAT<br />
         <span>STANDS OUT.</span>
       </h1>
 
@@ -92,7 +113,7 @@
       <div class="profile-glow"></div>
 
       <div class="profile-image-frame">
-        <img src="./img/123.png" alt="KuyaVerge portrait">
+        <img src="./img/123.png" alt="KuyaVerge portrait" />
       </div>
 
       <div class="profile-caption">
@@ -125,7 +146,7 @@
       <div class="eyebrow">A LITTLE ABOUT ME / 01</div>
 
       <h2>
-        IDEAS MADE<br>
+        IDEAS MADE<br />
         <span>VISIBLE.</span>
       </h2>
 
@@ -356,13 +377,13 @@
     </div>
 
     <div class="filters" id="filters">
-      <button class="filter active" data-filter="all">ALL WORK</button>
-      <button class="filter" data-filter="poster">POSTER</button>
-      <button class="filter" data-filter="apparel">APPAREL</button>
-      <button class="filter" data-filter="branding">BRANDING</button>
-      <button class="filter" data-filter="print">PRINT</button>
-      <button class="filter" data-filter="development">DEVELOPMENT</button>
-      <button class="filter" data-filter="3d">3D MODELING</button>
+      <button class="filter active" type="button" data-filter="all">ALL WORK</button>
+      <button class="filter" type="button" data-filter="poster">POSTER</button>
+      <button class="filter" type="button" data-filter="apparel">APPAREL</button>
+      <button class="filter" type="button" data-filter="branding">BRANDING</button>
+      <button class="filter" type="button" data-filter="print">PRINT</button>
+      <button class="filter" type="button" data-filter="development">DEVELOPMENT</button>
+      <button class="filter" type="button" data-filter="3d">3D MODELING</button>
     </div>
 
     <div class="project-grid" id="projectGrid">
@@ -555,7 +576,6 @@
 
     </div>
 
-
     <div class="gallery-subheading gallery-subheading-3d">
       <div>
         <span class="eyebrow">02 / BLENDER</span>
@@ -747,7 +767,7 @@
         <div class="eyebrow">HAVE A PROJECT IN MIND? / 11</div>
 
         <h2>
-          LET'S MAKE<br>
+          LET'S MAKE<br />
           <span>IT HAPPEN.</span>
         </h2>
 
@@ -756,11 +776,11 @@
         </p>
 
         <div class="contact-links">
-          <a href="https://www.facebook.com/lilfckingv11" target="_blank" rel="noopener">
+          <a href="https://www.facebook.com/lilfckingv11" target="_blank" rel="noopener noreferrer">
             FACEBOOK <span>↗</span>
           </a>
 
-          <a href="https://www.instagram.com/https_verge/" target="_blank" rel="noopener">
+          <a href="https://www.instagram.com/https_verge/" target="_blank" rel="noopener noreferrer">
             INSTAGRAM <span>↗</span>
           </a>
 
@@ -770,7 +790,12 @@
         </div>
       </div>
 
-      <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <form
+        class="contact-form"
+        id="contactForm"
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+      >
 
         <div class="form-heading">
           <span class="eyebrow">SEND A MESSAGE</span>
@@ -785,7 +810,7 @@
           placeholder="Enter your name"
           autocomplete="name"
           required
-        >
+        />
 
         <label for="contactEmail">EMAIL ADDRESS</label>
         <input
@@ -795,7 +820,7 @@
           placeholder="Enter your email"
           autocomplete="email"
           required
-        >
+        />
 
         <label for="contactSubject">SUBJECT</label>
         <input
@@ -804,7 +829,7 @@
           name="subject"
           placeholder="What is your message about?"
           required
-        >
+        />
 
         <label for="contactMessage">YOUR MESSAGE</label>
         <textarea
