@@ -1,4 +1,8 @@
 
+/* ========================================
+   GLOBAL SETTINGS
+======================================== */
+
 * {
   box-sizing: border-box;
 }
@@ -19,6 +23,15 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+.section-wrap {
+  padding-left: 9%;
+  padding-right: 9%;
+}
+
+/* ========================================
+   HEADER AND NAVIGATION
+======================================== */
 
 .site-header {
   height: 82px;
@@ -66,9 +79,9 @@ a {
 
 .nav {
   display: flex;
-  gap: 34px;
+  gap: 28px;
   color: #9ba8bc;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -100,22 +113,24 @@ a {
   cursor: pointer;
 }
 
-.section-wrap {
-  padding-left: 9%;
-  padding-right: 9%;
-}
-
-/* HERO SECTION */
+/* ========================================
+   HERO / HOME SECTION
+======================================== */
 
 .hero {
-  min-height: 690px;
+  min-height: calc(100vh - 82px);
   display: grid;
   grid-template-columns: 1.05fr .95fr;
   align-items: center;
   position: relative;
-  padding-top: 70px;
-  padding-bottom: 90px;
+  padding-top: 35px;
+  padding-bottom: 45px;
   overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
 }
 
 .eyebrow {
@@ -198,7 +213,7 @@ a {
 .hero-meta {
   display: flex;
   gap: 30px;
-  margin-top: 65px;
+  margin-top: 40px;
   border-top: 1px solid #263246;
   padding-top: 20px;
 }
@@ -220,18 +235,26 @@ a {
   letter-spacing: 1px;
 }
 
-/* HERO ART */
+/* ========================================
+   HOME PROFILE - LAYERED IMAGE DESIGN
+======================================== */
 
 .hero-art {
-  height: 470px;
+  height: 500px;
   position: relative;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  isolation: isolate;
 }
 
-.art-grid {
+/* Background grid */
+
+.hero-art .art-grid {
   position: absolute;
-  inset: 8% 3%;
+  inset: 5% 0;
+  z-index: -2;
   background-image:
     linear-gradient(#26364d55 1px, transparent 1px),
     linear-gradient(90deg, #26364d55 1px, transparent 1px);
@@ -244,108 +267,63 @@ a {
   );
 }
 
-.art-ring {
+/* Outer blue layer */
+
+.hero-art::before {
+  content: "";
   position: absolute;
-  width: 370px;
-  height: 370px;
-  border: 1px solid #3984ff66;
-  border-radius: 50%;
-  box-shadow:
-    0 0 80px #3984ff18,
-    inset 0 0 80px #3984ff12;
+  width: 340px;
+  height: 420px;
+  border: 2px solid #3984ff;
+  background: #3984ff12;
+  transform: rotate(8deg);
+  box-shadow: 0 0 45px #3984ff22;
+  z-index: -1;
 }
 
-.art-card {
+/* Inner decorative layer */
+
+.hero-art::after {
+  content: "";
   position: absolute;
-  box-shadow: 0 25px 70px #0009;
+  width: 340px;
+  height: 420px;
+  border: 1px solid #68a5ff88;
+  background: #10182755;
+  transform: rotate(-7deg);
+  z-index: -1;
 }
 
-.art-card-back {
-  background: #1b2c45;
-  color: #68a5ff;
-  padding: 28px;
-  font: 900 43px/.85 "Barlow Condensed";
-  transform: rotate(9deg) translate(70px, -15px);
-  width: 205px;
-  height: 275px;
-}
+/* Main profile picture */
 
-.art-card-back span {
-  font-size: 42px;
+.hero-profile {
+  position: relative;
+  z-index: 2;
   display: block;
-  margin-top: 30px;
+  width: 300px;
+  height: 390px;
+  object-fit: contain;
+  object-position: center;
+  background: #080b12;
+  border: 2px solid #3984ff;
+  box-shadow: 0 20px 55px #000b;
 }
 
-.art-card-front {
-  background: #3984ff;
-  color: white;
-  width: 230px;
-  height: 315px;
-  padding: 20px;
-  transform: rotate(-7deg) translate(-22px, 12px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.art-card-front small {
-  font-size: 8px;
-  letter-spacing: 2px;
-}
-
-.art-card-front strong {
-  font: 900 58px/.78 "Barlow Condensed";
-  letter-spacing: -1px;
-}
-
-.art-card-front em {
-  color: #09111f;
-  font-style: normal;
-}
-
-.art-index {
-  font-size: 9px;
-  letter-spacing: 2px;
-}
+/* Small label */
 
 .art-tag {
   position: absolute;
   right: 0;
-  bottom: 25px;
+  bottom: 15px;
+  z-index: 3;
   color: #9db9e8;
   font: 700 11px/1.4 "Barlow Condensed";
   letter-spacing: 2px;
 }
 
-.scroll-note {
-  position: absolute;
-  bottom: 28px;
-  left: 9%;
-  font-size: 9px;
-  color: #718096;
-  letter-spacing: 2px;
-}
-
-.scroll-note span {
-  color: #68a5ff;
-  margin-left: 12px;
-}
-
-/* HOME PROFILE IMAGE */
-
-.hero-profile {
-  width: 100%;
-  max-width: 350px;
-  height: 430px;
-  object-fit: cover;
-  object-position: center;
-  border: 1px solid #3984ff;
-  box-shadow: 0 20px 60px #0009;
-  position: relative;
-  z-index: 2;
-}
-
-/* PORTFOLIO SECTION */
+/* ========================================
+   PORTFOLIO SECTION
+======================================== */
 
 .portfolio {
   padding-top: 110px;
@@ -618,6 +596,8 @@ a {
   z-index: 2;
 }
 
+/* PROJECT INFO */
+
 .project-info {
   display: flex;
   justify-content: space-between;
@@ -692,7 +672,9 @@ a {
   width: 90%;
 }
 
-/* SKILLS SECTION */
+/* ========================================
+   SKILLS SECTION
+======================================== */
 
 .skills-section {
   padding-top: 100px;
@@ -738,7 +720,9 @@ a {
   margin-bottom: 18px;
 }
 
-/* ACHIEVEMENTS SECTION */
+/* ========================================
+   ACHIEVEMENTS SECTION
+======================================== */
 
 .achievements {
   padding-top: 100px;
@@ -786,7 +770,9 @@ a {
   line-height: 1.6;
 }
 
-/* EXPERIENCE SECTION */
+/* ========================================
+   EXPERIENCE SECTION
+======================================== */
 
 .experience {
   padding-top: 105px;
@@ -848,7 +834,9 @@ a {
   margin: 0;
 }
 
-/* ABOUT SECTION */
+/* ========================================
+   ABOUT SECTION
+======================================== */
 
 .about {
   padding-top: 125px;
@@ -876,8 +864,6 @@ a {
   background: #080b12;
 }
 
-/* PROFILE PHOTO FIX */
-
 .about-photo {
   position: absolute;
   inset: 0;
@@ -888,7 +874,7 @@ a {
   object-position: center;
 }
 
-/* Hide old decorations because the photo already contains them */
+/* Hide old decorations */
 
 .about-frame::before,
 .about-frame::after,
@@ -928,7 +914,9 @@ a {
   letter-spacing: 1px;
 }
 
-/* CV DOWNLOAD SECTION */
+/* ========================================
+   CV DOWNLOAD SECTION
+======================================== */
 
 .cv-section {
   padding: 75px 9%;
@@ -969,7 +957,9 @@ a {
   transform: translateY(-3px);
 }
 
-/* CONTACT SECTION */
+/* ========================================
+   CONTACT SECTION
+======================================== */
 
 .contact {
   padding-top: 100px;
@@ -1012,7 +1002,9 @@ a {
   color: #68a5ff;
 }
 
-/* FOOTER */
+/* ========================================
+   FOOTER
+======================================== */
 
 .footer {
   min-height: 85px;
@@ -1040,7 +1032,9 @@ a {
   font-size: 15px;
 }
 
-/* TABLET RESPONSIVE */
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
 
 @media (max-width: 900px) {
   .site-header {
@@ -1052,8 +1046,14 @@ a {
     padding-right: 6%;
   }
 
+  .nav {
+    gap: 15px;
+    font-size: 10px;
+  }
+
   .hero {
     grid-template-columns: 1fr .8fr;
+    min-height: calc(100vh - 82px);
   }
 
   .hero h1 {
@@ -1061,12 +1061,18 @@ a {
   }
 
   .hero-art {
-    transform: scale(.85);
+    height: 430px;
+  }
+
+  .hero-art::before,
+  .hero-art::after {
+    width: 280px;
+    height: 360px;
   }
 
   .hero-profile {
-    max-width: 290px;
-    height: 380px;
+    width: 250px;
+    height: 330px;
   }
 
   .project-grid {
@@ -1086,7 +1092,9 @@ a {
   }
 }
 
-/* MOBILE RESPONSIVE */
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
 
 @media (max-width: 650px) {
   .site-header {
@@ -1125,9 +1133,17 @@ a {
   }
 
   .hero {
-    display: block;
-    padding-top: 75px;
-    padding-bottom: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    padding-top: 65px;
+    padding-bottom: 75px;
+    gap: 20px;
+  }
+
+  .hero-content {
+    width: 100%;
   }
 
   .hero h1 {
@@ -1136,18 +1152,30 @@ a {
 
   .hero-art {
     height: 390px;
+    width: 100%;
     margin-top: 20px;
-    transform: scale(.9);
+  }
+
+  .hero-art::before,
+  .hero-art::after {
+    width: 260px;
+    height: 340px;
   }
 
   .hero-profile {
-    max-width: 280px;
-    height: 350px;
+    width: 230px;
+    height: 310px;
+  }
+
+  .art-tag {
+    right: 5%;
+    bottom: 0;
   }
 
   .hero-meta {
     gap: 18px;
-    margin-top: 45px;
+    margin-top: 35px;
+    flex-wrap: wrap;
   }
 
   .hero-meta strong {
@@ -1267,7 +1295,9 @@ a {
   }
 }
 
-/* SMALL MOBILE SCREENS */
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
 
 @media (max-width: 380px) {
   .hero h1 {
@@ -1289,5 +1319,16 @@ a {
 
   .hero-meta {
     flex-wrap: wrap;
+  }
+
+  .hero-profile {
+    width: 210px;
+    height: 290px;
+  }
+
+  .hero-art::before,
+  .hero-art::after {
+    width: 235px;
+    height: 315px;
   }
 }
