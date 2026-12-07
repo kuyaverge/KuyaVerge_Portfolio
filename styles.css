@@ -526,6 +526,78 @@ a {
   font-size: 39px;
 }
 
+/* BLENDER 3D MODELING PROJECT */
+
+.art-3d {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 45%, #245ba5 0%, #142b4b 38%, #080f1c 78%);
+  border: 1px solid #294a72;
+}
+
+.art-3d::before {
+  content: "";
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border: 1px solid #68a5ff44;
+  border-radius: 50%;
+  box-shadow:
+    0 0 35px #3984ff22,
+    inset 0 0 35px #3984ff22;
+}
+
+.art-3d::after {
+  content: "";
+  position: absolute;
+  width: 145px;
+  height: 145px;
+  border: 1px dashed #68a5ff66;
+  border-radius: 50%;
+}
+
+.art-3d .blender-symbol {
+  position: relative;
+  z-index: 1;
+  width: 105px;
+  height: 105px;
+  display: grid;
+  place-items: center;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #3984ff, #1453a8);
+  box-shadow: 0 15px 40px #0008;
+  color: white;
+  font: 900 48px "Barlow Condensed";
+  transform: rotate(-8deg);
+}
+
+.art-3d .blender-symbol span {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.art-3d .three-d-label {
+  position: absolute;
+  z-index: 2;
+  bottom: 48px;
+  color: #dceaff;
+  font: 700 11px "DM Sans";
+  letter-spacing: 3px;
+}
+
+.art-3d > span {
+  z-index: 2;
+}
+
+.art-3d > small {
+  z-index: 2;
+}
+
 .project-info {
   display: flex;
   justify-content: space-between;
@@ -590,6 +662,7 @@ a {
 }
 
 /* PROFILE PHOTO FIX */
+
 .about-photo {
   position: absolute;
   inset: 0;
@@ -601,6 +674,7 @@ a {
 }
 
 /* Hide old decorations because the photo already contains them */
+
 .about-frame::before,
 .about-frame::after,
 .about-frame .frame-label,
