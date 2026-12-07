@@ -1,0 +1,882 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: #080b12;
+  color: #f4f7ff;
+  font-family: "DM Sans", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1b2638;
+  background: rgba(8, 11, 18, .94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(14px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  background: #3984ff;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-family: "Barlow Condensed";
+  font-weight: 900;
+  font-size: 21px;
+  transform: skew(-7deg);
+}
+
+.brand-name {
+  font-family: "Barlow Condensed";
+  font-size: 19px;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+}
+
+.brand-name b {
+  color: #68a5ff;
+}
+
+.nav {
+  display: flex;
+  gap: 34px;
+  color: #9ba8bc;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #fff;
+}
+
+.header-cta,
+.button {
+  font-size: 11px;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+}
+
+.header-cta span,
+.text-link span {
+  color: #68a5ff;
+  margin-left: 8px;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 24px;
+}
+
+.section-wrap {
+  padding-left: 9%;
+  padding-right: 9%;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 690px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  position: relative;
+  padding-top: 70px;
+  padding-bottom: 90px;
+  overflow: hidden;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 2.2px;
+  color: #7faeff;
+  font-weight: 700;
+}
+
+.pulse {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #3984ff;
+  border-radius: 50%;
+  margin-right: 9px;
+  box-shadow: 0 0 14px #3984ff;
+}
+
+.hero h1,
+.section-heading h2,
+.about h2,
+.contact h2 {
+  font-family: "Barlow Condensed";
+  font-size: clamp(68px, 8.2vw, 112px);
+  line-height: .86;
+  letter-spacing: -1.8px;
+  margin: 24px 0;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.about h2 span,
+.contact h2 span {
+  color: #3984ff;
+}
+
+.hero-text {
+  max-width: 440px;
+  color: #9ca9bc;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 32px;
+}
+
+.button {
+  padding: 16px 21px;
+  display: inline-block;
+}
+
+.button-primary {
+  background: #3984ff;
+  color: white;
+  box-shadow: 0 8px 28px #1c5ec544;
+}
+
+.button-primary span {
+  margin-left: 18px;
+}
+
+.text-link {
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+}
+
+.hero-meta {
+  display: flex;
+  gap: 30px;
+  margin-top: 65px;
+  border-top: 1px solid #263246;
+  padding-top: 20px;
+}
+
+.hero-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-meta strong {
+  font: 700 15px "Barlow Condensed";
+  letter-spacing: 1px;
+}
+
+.hero-meta small {
+  font-size: 8px;
+  color: #718096;
+  letter-spacing: 1px;
+}
+
+/* HERO ART */
+
+.hero-art {
+  height: 470px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.art-grid {
+  position: absolute;
+  inset: 8% 3%;
+  background-image:
+    linear-gradient(#26364d55 1px, transparent 1px),
+    linear-gradient(90deg, #26364d55 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: linear-gradient(
+    transparent,
+    #000 20%,
+    #000 80%,
+    transparent
+  );
+}
+
+.art-ring {
+  position: absolute;
+  width: 370px;
+  height: 370px;
+  border: 1px solid #3984ff66;
+  border-radius: 50%;
+  box-shadow:
+    0 0 80px #3984ff18,
+    inset 0 0 80px #3984ff12;
+}
+
+.art-card {
+  position: absolute;
+  box-shadow: 0 25px 70px #0009;
+}
+
+.art-card-back {
+  background: #1b2c45;
+  color: #68a5ff;
+  padding: 28px;
+  font: 900 43px/.85 "Barlow Condensed";
+  transform: rotate(9deg) translate(70px, -15px);
+  width: 205px;
+  height: 275px;
+}
+
+.art-card-back span {
+  font-size: 42px;
+  display: block;
+  margin-top: 30px;
+}
+
+.art-card-front {
+  background: #3984ff;
+  color: white;
+  width: 230px;
+  height: 315px;
+  padding: 20px;
+  transform: rotate(-7deg) translate(-22px, 12px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.art-card-front small {
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.art-card-front strong {
+  font: 900 58px/.78 "Barlow Condensed";
+  letter-spacing: -1px;
+}
+
+.art-card-front em {
+  color: #09111f;
+  font-style: normal;
+}
+
+.art-index {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.art-tag {
+  position: absolute;
+  right: 0;
+  bottom: 25px;
+  color: #9db9e8;
+  font: 700 11px/1.4 "Barlow Condensed";
+  letter-spacing: 2px;
+}
+
+.scroll-note {
+  position: absolute;
+  bottom: 28px;
+  left: 9%;
+  font-size: 9px;
+  color: #718096;
+  letter-spacing: 2px;
+}
+
+.scroll-note span {
+  color: #68a5ff;
+  margin-left: 12px;
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio {
+  padding-top: 110px;
+  padding-bottom: 115px;
+  background: #0b111c;
+  border-top: 1px solid #172338;
+  border-bottom: 1px solid #172338;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.section-heading h2,
+.about h2,
+.contact h2 {
+  font-size: clamp(56px, 6vw, 82px);
+  margin: 18px 0 0;
+}
+
+.section-heading p {
+  max-width: 350px;
+  color: #8d9bb0;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 5px;
+}
+
+.filters {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 42px 0 25px;
+}
+
+.filter {
+  border: 1px solid #26364c;
+  background: transparent;
+  color: #8c9ab0;
+  padding: 10px 16px;
+  font: 700 9px "DM Sans";
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.filter:hover,
+.filter.active {
+  background: #3984ff;
+  border-color: #3984ff;
+  color: white;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.project-card {
+  min-width: 0;
+}
+
+.project-art {
+  height: 270px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px;
+  isolation: isolate;
+}
+
+.project-art > span {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  font-size: 8px;
+  letter-spacing: 2px;
+  opacity: .7;
+}
+
+.project-art > small {
+  position: absolute;
+  bottom: 17px;
+  left: 18px;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.project-art strong {
+  font: 900 52px/.83 "Barlow Condensed";
+  letter-spacing: -1px;
+}
+
+.art-poster {
+  background: radial-gradient(
+    circle at 80% 20%,
+    #73b7ff,
+    #1556a9 35%,
+    #091c3b 75%
+  );
+}
+
+.art-poster:after {
+  content: "✳";
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  font-size: 100px;
+  color: #ffffff22;
+  z-index: -1;
+}
+
+.art-shirt {
+  background: linear-gradient(135deg, #172a42, #101722);
+}
+
+.shirt-shape {
+  align-self: center;
+  width: 135px;
+  height: 160px;
+  background: #3984ff;
+  clip-path: polygon(
+    25% 0,
+    40% 8%,
+    60% 8%,
+    75% 0,
+    100% 20%,
+    83% 42%,
+    73% 32%,
+    73% 100%,
+    27% 100%,
+    27% 32%,
+    17% 42%,
+    0 20%
+  );
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font: 900 28px "Barlow Condensed";
+  color: white;
+}
+
+.shirt-shape small {
+  font: 700 7px "DM Sans";
+  letter-spacing: 2px;
+}
+
+.art-jersey {
+  background: linear-gradient(140deg, #07111e, #163f73);
+}
+
+.art-jersey:after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 30px solid #3984ff33;
+  border-radius: 50%;
+  right: -45px;
+  top: 35px;
+  z-index: -1;
+}
+
+.art-jersey strong {
+  font-size: 43px;
+}
+
+.art-brand {
+  background: linear-gradient(135deg, #d7e5f8, #8baed7);
+  color: #101b2c;
+}
+
+.art-brand strong {
+  font-size: 48px;
+}
+
+.art-brand i {
+  color: #3984ff;
+  font-style: normal;
+}
+
+.art-tarpaulin {
+  background: linear-gradient(135deg, #142e4d, #3984ff);
+}
+
+.art-tarpaulin strong {
+  font-size: 48px;
+}
+
+.art-polo {
+  background: linear-gradient(135deg, #121a29, #283e5a);
+}
+
+.art-polo strong {
+  font-size: 39px;
+}
+
+.project-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 2px;
+}
+
+.project-info h3 {
+  font: 700 18px "Barlow Condensed";
+  letter-spacing: .4px;
+  margin: 0 0 4px;
+}
+
+.project-info p {
+  margin: 0;
+  color: #7d8ba0;
+  font-size: 10px;
+}
+
+.project-info > span {
+  color: #68a5ff;
+  font-size: 20px;
+}
+
+.portfolio-hint {
+  font-size: 8px;
+  color: #63738b;
+  letter-spacing: 1.5px;
+  margin-top: 28px;
+}
+
+.project-card.hidden {
+  display: none;
+}
+
+/* ABOUT SECTION */
+
+.about {
+  padding-top: 125px;
+  padding-bottom: 125px;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 11%;
+  align-items: center;
+}
+
+.about-visual {
+  min-width: 0;
+  height: 410px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.about-frame {
+  width: min(100%, 285px);
+  height: 350px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #3984ff;
+  background: #080b12;
+}
+
+/* PROFILE PHOTO FIX */
+.about-photo {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Hide old decorations because the photo already contains them */
+.about-frame::before,
+.about-frame::after,
+.about-frame .frame-label,
+.about-frame .frame-bottom,
+.about-frame .monogram,
+.about-visual .about-stamp {
+  display: none !important;
+}
+
+.about-copy p {
+  color: #8f9db1;
+  font-size: 12px;
+  line-height: 1.9;
+  max-width: 520px;
+}
+
+.about-copy .about-lead {
+  font-size: 16px;
+  color: #e9f1ff;
+  font-weight: 700;
+  margin-top: 27px;
+}
+
+.skill-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 26px 0 30px;
+}
+
+.skill-list span {
+  border: 1px solid #26364c;
+  padding: 9px 11px;
+  font-size: 8px;
+  color: #a9bad2;
+  letter-spacing: 1px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+  padding-top: 100px;
+  padding-bottom: 105px;
+  background: linear-gradient(110deg, #0d1727, #0b111c);
+  border-top: 1px solid #1a2a40;
+}
+
+.contact h2 {
+  font-size: clamp(66px, 8vw, 100px);
+  margin: 22px 0;
+}
+
+.contact > p {
+  max-width: 430px;
+  color: #8e9bb0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.contact-links {
+  display: flex;
+  gap: 0;
+  margin-top: 38px;
+  border-top: 1px solid #29374c;
+  max-width: 700px;
+}
+
+.contact-links a {
+  flex: 1;
+  padding: 20px 18px 20px 0;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  border-bottom: 1px solid #29374c;
+}
+
+.contact-links a span {
+  float: right;
+  color: #68a5ff;
+}
+
+/* FOOTER */
+
+.footer {
+  min-height: 85px;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer > span,
+.footer > a:last-child {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #718096;
+}
+
+.footer .brand-mark {
+  width: 30px;
+  height: 30px;
+  font-size: 17px;
+}
+
+.footer .brand-name {
+  font-size: 15px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .site-header {
+    padding: 0 5%;
+  }
+
+  .section-wrap {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 0.8fr;
+  }
+
+  .hero h1 {
+    font-size: 76px;
+  }
+
+  .hero-art {
+    transform: scale(.85);
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about {
+    gap: 6%;
+  }
+
+  .scroll-note {
+    left: 6%;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+  .site-header {
+    height: 70px;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    margin-right: 18px;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 69px;
+    left: 0;
+    right: 0;
+    background: #0c1421;
+    padding: 22px 6%;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: 1px solid #26364c;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .header-cta {
+    font-size: 9px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .hero {
+    display: block;
+    padding-top: 75px;
+    padding-bottom: 90px;
+  }
+
+  .hero h1 {
+    font-size: 75px;
+  }
+
+  .hero-art {
+    height: 390px;
+    margin-top: 20px;
+    transform: scale(.9);
+  }
+
+  .hero-meta {
+    gap: 18px;
+    margin-top: 45px;
+  }
+
+  .hero-meta strong {
+    font-size: 13px;
+  }
+
+  .hero-meta small {
+    font-size: 7px;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-heading p {
+    margin-top: 20px;
+  }
+
+  .portfolio {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .project-art {
+    height: 300px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    padding-top: 85px;
+    padding-bottom: 85px;
+    gap: 45px;
+  }
+
+  .about-visual {
+    height: auto;
+    min-height: 350px;
+  }
+
+  .about-frame {
+    width: min(100%, 285px);
+    height: 350px;
+  }
+
+  .contact {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .contact-links {
+    flex-direction: column;
+  }
+
+  .contact-links a {
+    padding: 16px 0;
+  }
+
+  .footer {
+    padding: 24px 6%;
+    flex-wrap: wrap;
+  }
+
+  .footer > span {
+    order: 3;
+    width: 100%;
+  }
+
+  .scroll-note {
+    bottom: 25px;
+  }
+}
