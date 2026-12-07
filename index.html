@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="KUYAVERGE GRAPHIXS — graphic design, web development, and Blender 3D modeling portfolio." />
-  <title>KUYAVERGE GRAPHIXS | Design Portfolio</title>
+  <meta name="description" content="KUYAVERGE GRAPHIXS — Full-stack development, graphic design, and Blender 3D modeling portfolio." />
+  <title>KUYAVERGE GRAPHIXS | Personal Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,403 +16,571 @@
 
 <body>
 
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="KuyaVerge Graphixs home">
-      <span class="brand-mark">KV</span>
-      <span class="brand-name">KUYAVERGE <b>GRAPHIXS</b></span>
-    </a>
+<header class="site-header">
+  <a class="brand" href="#home">
+    <span class="brand-mark">KV</span>
+    <span class="brand-name">KUYAVERGE <b>GRAPHIXS</b></span>
+  </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 
-    <nav class="nav" id="nav">
-      <a class="active" href="#home">Home</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <nav class="nav" id="nav">
+    <a class="active" href="#home">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#portfolio">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <a class="header-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
-  </header>
+  <a class="header-cta" href="./Vergil_Donaire_Resume.pdf" download>
+    DOWNLOAD CV <span>↓</span>
+  </a>
+</header>
 
-  <main>
+<main>
 
-    <!-- HOME SECTION -->
-    <section class="hero section-wrap" id="home">
+  <!-- HOME -->
+  <section class="hero section-wrap" id="home">
 
-      <div class="hero-copy">
-
-        <div class="eyebrow">
-          <span class="pulse"></span>
-          FULL-STACK DEVELOPER / GRAPHICS DESIGNER / 3D MODELER
-        </div>
-
-        <h1>
-          DESIGN THAT<br>
-          <span>STANDS OUT.</span>
-        </h1>
-
-        <p class="hero-text">
-          I'm a full-stack developer, graphics designer, and 3D modeler using Blender, as well as a member of Team Hussler Production. I build digital experiences, create bold visuals, and bring creative ideas to life through 3D modeling. Welcome to my corner of creativity.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button button-primary" href="#portfolio">
-            EXPLORE MY WORK <span>↘</span>
-          </a>
-
-          <a class="text-link" href="#about">
-            GET TO KNOW ME <span>↗</span>
-          </a>
-        </div>
-
-        <div class="hero-meta">
-          <div>
-            <strong>CREATIVE</strong>
-            <small>IDEAS INTO VISUALS</small>
-          </div>
-
-          <div>
-            <strong>ORIGINAL</strong>
-            <small>MADE WITH PURPOSE</small>
-          </div>
-
-          <div>
-            <strong>KUYAVERGE</strong>
-            <small>GRAPHIXS PORTFOLIO</small>
-          </div>
-        </div>
-
+    <div class="hero-copy">
+      <div class="eyebrow">
+        <span class="pulse"></span>
+        FULL-STACK DEVELOPER / GRAPHICS DESIGNER / 3D MODELER
       </div>
 
-      <div class="hero-art" aria-label="Decorative graphic design composition">
+      <h1>
+        DESIGN THAT<br>
+        <span>STANDS OUT.</span>
+      </h1>
 
-        <div class="art-grid"></div>
-        <div class="art-ring"></div>
-
-        <div class="art-card art-card-back">
-          CREATE<br>
-          YOUR<br>
-          VISION
-          <span>✳</span>
-        </div>
-
-        <div class="art-card art-card-front">
-          <small>KV / VISUAL STUDIO</small>
-
-          <strong>
-            BUILT<br>
-            TO<br>
-            <em>STAND</em><br>
-            OUT.
-          </strong>
-
-          <span class="art-index">01 — 26</span>
-        </div>
-
-        <div class="art-tag">
-          DESIGN<br>
-          WITHOUT<br>
-          LIMITS.
-        </div>
-
-      </div>
-
-      <div class="scroll-note">
-        SCROLL TO EXPLORE <span>↓</span>
-      </div>
-
-    </section>
-
-
-    <!-- PORTFOLIO SECTION -->
-    <section class="portfolio section-wrap" id="portfolio">
-
-      <div class="section-heading">
-
-        <div>
-          <div class="eyebrow">SELECTED CREATIONS / 01</div>
-          <h2>MY <span>PORTFOLIO.</span></h2>
-        </div>
-
-        <p>
-          A collection of graphic designs, apparel concepts, branding projects, print layouts, and 3D creations made using Blender.
-        </p>
-
-      </div>
-
-      <div class="filters" id="filters">
-        <button class="filter active" data-filter="all">ALL WORK</button>
-        <button class="filter" data-filter="poster">POSTER</button>
-        <button class="filter" data-filter="apparel">APPAREL</button>
-        <button class="filter" data-filter="branding">BRANDING</button>
-        <button class="filter" data-filter="print">PRINT</button>
-        <button class="filter" data-filter="3d">3D MODELING</button>
-      </div>
-
-      <div class="project-grid" id="projectGrid">
-
-        <article class="project-card" data-category="poster">
-          <div class="project-art art-poster">
-            <span>KV / 001</span>
-            <strong>MAKE<br>IT<br>LOUD.</strong>
-            <small>POSTER DESIGN</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Bold Poster Concept</h3>
-              <p>Poster Design</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="apparel">
-          <div class="project-art art-shirt">
-            <span>KV / 002</span>
-
-            <div class="shirt-shape">
-              KV<br>
-              <small>GRAPHIXS</small>
-            </div>
-
-            <small>APPAREL DESIGN</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Streetwear Graphic</h3>
-              <p>T-Shirt Design</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="apparel">
-          <div class="project-art art-jersey">
-            <span>KV / 003</span>
-            <strong>PLAY<br>WITH<br>PURPOSE</strong>
-            <small>JERSEY DESIGN</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Team Jersey Concept</h3>
-              <p>Sportswear Design</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="branding">
-          <div class="project-art art-brand">
-            <span>KV / 004</span>
-            <strong>
-              YOUR<br>
-              BRAND.<br>
-              <i>YOUR</i><br>
-              IDENTITY.
-            </strong>
-            <small>BRAND VISUALS</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Identity Direction</h3>
-              <p>Branding</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="print">
-          <div class="project-art art-tarpaulin">
-            <span>KV / 005</span>
-            <strong>
-              BIG<br>
-              IDEAS.<br>
-              BIG<br>
-              IMPACT.
-            </strong>
-            <small>TARPAULIN LAYOUT</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Event Layout Concept</h3>
-              <p>Large Format Print</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="apparel">
-          <div class="project-art art-polo">
-            <span>KV / 006</span>
-            <strong>
-              DETAILS<br>
-              MAKE THE<br>
-              DIFFERENCE.
-            </strong>
-            <small>POLO / LONG SLEEVE</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Custom Apparel Set</h3>
-              <p>Polo & Long Sleeve</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-
-        <!-- NEW 3D MODELING PROJECT -->
-        <article class="project-card" data-category="3d">
-          <div class="project-art art-3d">
-            <span>KV / 007</span>
-
-            <div class="blender-symbol">3D</div>
-
-            <strong>
-              CREATE.<br>
-              MODEL.<br>
-              RENDER.
-            </strong>
-
-            <small>BLENDER 3D MODELING</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>3D Modeling Project</h3>
-              <p>Blender 3D Creation</p>
-            </div>
-            <span>↗</span>
-          </div>
-        </article>
-
-      </div>
-
-      <p class="portfolio-hint">
-        SAMPLE PROJECT PREVIEWS — REPLACE THEM WITH YOUR ACTUAL DESIGN AND BLENDER RENDER IMAGES.
+      <p class="hero-text">
+        I'm a full-stack developer, graphics designer, and 3D modeler using Blender, as well as a member of Team Hussler Production. I build digital experiences, create bold visuals, and bring creative ideas to life through 3D modeling.
       </p>
 
-    </section>
-
-
-    <!-- ABOUT ME SECTION -->
-    <section class="about section-wrap" id="about">
-
-      <div class="about-visual">
-        <div class="about-frame">
-          <img
-            src="./img/123.png"
-            alt="KuyaVerge Profile Photo"
-            class="about-photo"
-            loading="eager"
-          />
-        </div>
-      </div>
-
-
-      <div class="about-copy">
-
-        <div class="eyebrow">
-          A LITTLE ABOUT ME / 02
-        </div>
-
-        <h2>
-          IDEAS MADE<br>
-          <span>VISIBLE.</span>
-        </h2>
-
-        <p class="about-lead">
-          I'm a full-stack developer, graphics designer, and 3D modeler using Blender. I'm also a member of Team Hussler Production and the creative mind behind KUYAVERGE GRAPHIXS.
-        </p>
-
-        <p>
-          This portfolio is a space to showcase my work in web development, graphic design, and 3D modeling. From digital layouts and apparel designs to 3D creations using Blender, every project is an opportunity to bring creative ideas to life and create something memorable.
-        </p>
-
-        <div class="skill-list">
-          <span>FULL-STACK DEVELOPMENT</span>
-          <span>GRAPHICS DESIGN</span>
-          <span>3D MODELING (BLENDER)</span>
-          <span>POSTER DESIGN</span>
-          <span>APPAREL</span>
-          <span>LAYOUT</span>
-          <span>VISUAL CONCEPTS</span>
-        </div>
-
-        <a class="text-link" href="#contact">
-          LET'S CREATE SOMETHING <span>↗</span>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#portfolio">
+          EXPLORE MY WORK <span>↘</span>
         </a>
 
+        <a class="text-link" href="./Vergil_Donaire_Resume.pdf" download>
+          DOWNLOAD MY CV <span>↓</span>
+        </a>
       </div>
 
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="contact section-wrap" id="contact">
-
-      <div class="eyebrow">
-        HAVE A PROJECT IN MIND? / 03
+      <div class="hero-meta">
+        <div>
+          <strong>CREATIVE</strong>
+          <small>IDEAS INTO VISUALS</small>
+        </div>
+        <div>
+          <strong>DEVELOPER</strong>
+          <small>BUILDING DIGITAL IDEAS</small>
+        </div>
+        <div>
+          <strong>KUYAVERGE</strong>
+          <small>GRAPHIXS PORTFOLIO</small>
+        </div>
       </div>
+    </div>
+
+    <!-- HOME PROFILE IMAGE -->
+    <div class="hero-art hero-profile">
+      <div class="profile-glow"></div>
+      <div class="profile-image-frame">
+        <img src="./img/123.png" alt="KuyaVerge portrait">
+      </div>
+      <div class="profile-caption">
+        <span>KUYAVERGE GRAPHIXS</span>
+        <strong>CREATIVE MIND. DIGITAL BUILDER.</strong>
+      </div>
+    </div>
+
+    <div class="scroll-note">
+      SCROLL TO EXPLORE <span>↓</span>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section class="skills-section section-wrap" id="skills">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">WHAT I DO / 01</div>
+        <h2>MY <span>SKILLS.</span></h2>
+      </div>
+      <p>
+        A combination of technical knowledge and creative skills used to develop digital solutions and visual experiences.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+
+      <article class="skill-card">
+        <div class="skill-number">01</div>
+        <div class="skill-icon">⌨</div>
+        <h3>WEB DEVELOPMENT</h3>
+        <p>Building responsive websites and interactive digital experiences.</p>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>React.js</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-number">02</div>
+        <div class="skill-icon">⌘</div>
+        <h3>APP DEVELOPMENT</h3>
+        <p>Creating desktop and mobile application experiences.</p>
+        <div class="skill-tags">
+          <span>Flutter</span>
+          <span>Dart</span>
+          <span>C#</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-number">03</div>
+        <div class="skill-icon">✳</div>
+        <h3>GRAPHIC DESIGN</h3>
+        <p>Creating visual materials, layouts, branding, and promotional designs.</p>
+        <div class="skill-tags">
+          <span>Photoshop</span>
+          <span>CorelDRAW</span>
+          <span>Layout</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-number">04</div>
+        <div class="skill-icon">◇</div>
+        <h3>3D MODELING</h3>
+        <p>Exploring 3D modeling, creative objects, and rendering using Blender.</p>
+        <div class="skill-tags">
+          <span>Blender</span>
+          <span>3D Modeling</span>
+          <span>Rendering</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-number">05</div>
+        <div class="skill-icon">▤</div>
+        <h3>DATABASE MANAGEMENT</h3>
+        <p>Working with relational databases for application data management.</p>
+        <div class="skill-tags">
+          <span>MySQL</span>
+          <span>Database Design</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-number">06</div>
+        <div class="skill-icon">↗</div>
+        <h3>VERSION CONTROL</h3>
+        <p>Managing project source code and website deployments.</p>
+        <div class="skill-tags">
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>Railway</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- PROJECTS / PORTFOLIO -->
+  <section class="portfolio section-wrap" id="portfolio">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">SELECTED CREATIONS / 02</div>
+        <h2>MY <span>PROJECTS.</span></h2>
+      </div>
+      <p>
+        A collection of graphic designs, application development projects, branding concepts, and Blender 3D creations.
+      </p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="all">ALL WORK</button>
+      <button class="filter" data-filter="poster">POSTER</button>
+      <button class="filter" data-filter="apparel">APPAREL</button>
+      <button class="filter" data-filter="branding">BRANDING</button>
+      <button class="filter" data-filter="print">PRINT</button>
+      <button class="filter" data-filter="development">DEVELOPMENT</button>
+      <button class="filter" data-filter="3d">3D MODELING</button>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+
+      <article class="project-card" data-category="poster">
+        <div class="project-art art-poster">
+          <span>KV / 001</span>
+          <strong>MAKE<br>IT<br>LOUD.</strong>
+          <small>POSTER DESIGN</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Bold Poster Concept</h3>
+            <p>Poster Design</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="apparel">
+        <div class="project-art art-shirt">
+          <span>KV / 002</span>
+          <div class="shirt-shape">KV<br><small>GRAPHIXS</small></div>
+          <small>APPAREL DESIGN</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Streetwear Graphic</h3>
+            <p>T-Shirt Design</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="apparel">
+        <div class="project-art art-jersey">
+          <span>KV / 003</span>
+          <strong>PLAY<br>WITH<br>PURPOSE</strong>
+          <small>JERSEY DESIGN</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Team Jersey Concept</h3>
+            <p>Sportswear Design</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="branding">
+        <div class="project-art art-brand">
+          <span>KV / 004</span>
+          <strong>YOUR<br>BRAND.<br><i>YOUR</i><br>IDENTITY.</strong>
+          <small>BRAND VISUALS</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Identity Direction</h3>
+            <p>Branding</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="print">
+        <div class="project-art art-tarpaulin">
+          <span>KV / 005</span>
+          <strong>BIG<br>IDEAS.<br>BIG<br>IMPACT.</strong>
+          <small>TARPAULIN LAYOUT</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Event Layout Concept</h3>
+            <p>Large Format Print</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="apparel">
+        <div class="project-art art-polo">
+          <span>KV / 006</span>
+          <strong>DETAILS<br>MAKE THE<br>DIFFERENCE.</strong>
+          <small>POLO / LONG SLEEVE</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Custom Apparel Set</h3>
+            <p>Polo & Long Sleeve</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="3d">
+        <div class="project-art art-3d">
+          <span>KV / 007</span>
+          <div class="blender-symbol">3D</div>
+          <strong>CREATE.<br>MODEL.<br>RENDER.</strong>
+          <small>BLENDER 3D MODELING</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>3D Modeling Project</h3>
+            <p>Blender 3D Creation</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="development">
+        <div class="project-art art-development">
+          <span>KV / 008</span>
+          <strong>BUILD<br>BETTER<br>SYSTEMS.</strong>
+          <small>APPLICATION DEVELOPMENT</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>Inventory Management System</h3>
+            <p>Flutter / ASP.NET Core / MySQL</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="development">
+        <div class="project-art art-development">
+          <span>KV / 009</span>
+          <strong>DESIGN.<br>DEVELOP.<br>CREATE.</strong>
+          <small>WEB DEVELOPMENT</small>
+        </div>
+        <div class="project-info">
+          <div>
+            <h3>KUYAVERGE GRAPHIXS</h3>
+            <p>Personal Portfolio Website</p>
+          </div>
+          <span>↗</span>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="portfolio-hint">
+      PROJECT PREVIEWS — ADD YOUR ACTUAL PROJECT IMAGES AND RENDERS TO PERSONALIZE THIS SECTION.
+    </p>
+  </section>
+
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements-section section-wrap" id="achievements">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">MILESTONES / 03</div>
+        <h2>MY <span>ACHIEVEMENTS.</span></h2>
+      </div>
+      <p>
+        Recognition and milestones that reflect my creativity, learning, and dedication.
+      </p>
+    </div>
+
+    <div class="achievement-list">
+
+      <article class="achievement-card">
+        <div class="achievement-year">01</div>
+        <div>
+          <span class="achievement-label">POSTER MAKING</span>
+          <h3>3RD PLACE — POSTER MAKING</h3>
+          <p>Recognition for creative visual design and poster-making skills.</p>
+        </div>
+        <span class="achievement-mark">↗</span>
+      </article>
+
+      <article class="achievement-card">
+        <div class="achievement-year">02</div>
+        <div>
+          <span class="achievement-label">WEB DEVELOPMENT</span>
+          <h3>3RD PLACE — WEBSITE MAKING CONTEST</h3>
+          <p>Recognition for website development and creative technical work.</p>
+        </div>
+        <span class="achievement-mark">↗</span>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+  <section class="experience-section section-wrap" id="experience">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">MY JOURNEY / 04</div>
+        <h2>EXPERIENCE & <span>EDUCATION.</span></h2>
+      </div>
+      <p>
+        My creative and technical journey through design, development, and education.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-type">CREATIVE EXPERIENCE</span>
+          <h3>LAYOUT ARTIST</h3>
+          <h4>TECHNOLOGICAL TRIBUNE</h4>
+          <p>
+            Contributes to layout and visual presentation work for publication materials.
+          </p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-type">DEVELOPMENT EXPERIENCE</span>
+          <h3>FULL-STACK DEVELOPER</h3>
+          <h4>TEAM HUSSLER</h4>
+          <p>
+            Works on front-end and back-end aspects of application and website development.
+          </p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-type">EDUCATION</span>
+          <h3>CEBU TECHNOLOGICAL UNIVERSITY</h3>
+          <h4>DAANBANTAYAN CAMPUS — TABOGON EXTENSION</h4>
+          <p>2023–2027</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-type">SECONDARY EDUCATION</span>
+          <h3>DAANTABOGON NATIONAL HIGH SCHOOL</h3>
+          <p>2016–2021</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-type">PRIMARY EDUCATION</span>
+          <h3>DAANTABOGON ELEMENTARY SCHOOL</h3>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="about section-wrap" id="about">
+
+    <div class="about-visual">
+      <div class="about-frame">
+        <img
+          src="./img/123.png"
+          alt="KuyaVerge Profile Photo"
+          class="about-photo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <div class="eyebrow">A LITTLE ABOUT ME / 05</div>
 
       <h2>
-        LET'S MAKE<br>
-        <span>IT HAPPEN.</span>
+        IDEAS MADE<br>
+        <span>VISIBLE.</span>
       </h2>
 
-      <p>
-        Have a question, collaboration idea, or want to see more of my work? Reach out through my social platforms.
+      <p class="about-lead">
+        I'm a full-stack developer, graphics designer, and 3D modeler using Blender. I'm also a member of Team Hussler Production and the creative mind behind KUYAVERGE GRAPHIXS.
       </p>
 
-      <div class="contact-links">
+      <p>
+        This portfolio showcases my work in web development, graphic design, layout creation, and 3D modeling. I enjoy combining technology and creativity to turn ideas into meaningful digital experiences and visual designs.
+      </p>
 
-        <a href="https://www.facebook.com/lilfckingv11" target="_blank" rel="noopener">
-          FACEBOOK <span>↗</span>
-        </a>
-
-        <a href="https://www.instagram.com/https_verge/" target="_blank" rel="noopener">
-          INSTAGRAM <span>↗</span>
-        </a>
-
-        <a href="mailto:admin.kuyaverge@gmail.com">
-          EMAIL <span>↗</span>
-        </a>
-
+      <div class="skill-list">
+        <span>FULL-STACK DEVELOPMENT</span>
+        <span>GRAPHICS DESIGN</span>
+        <span>3D MODELING (BLENDER)</span>
+        <span>POSTER DESIGN</span>
+        <span>APPAREL</span>
+        <span>LAYOUT</span>
+        <span>MYSQL</span>
       </div>
 
-    </section>
+      <a class="text-link" href="#contact">
+        LET'S CREATE SOMETHING <span>↗</span>
+      </a>
+    </div>
 
-  </main>
+  </section>
 
 
-  <!-- FOOTER -->
-  <footer class="footer">
+  <!-- CV DOWNLOAD -->
+  <section class="cv-section section-wrap">
+    <div>
+      <div class="eyebrow">MY RESUME / 06</div>
+      <h2>WANT TO KNOW <span>MORE?</span></h2>
+      <p>Download my CV to learn more about my skills, experience, education, and achievements.</p>
+    </div>
 
-    <a class="brand" href="#home">
-      <span class="brand-mark">KV</span>
-      <span class="brand-name">KUYAVERGE <b>GRAPHIXS</b></span>
+    <a class="button button-primary cv-button" href="./Vergil_Donaire_Resume.pdf" download>
+      DOWNLOAD MY CV <span>↓</span>
     </a>
+  </section>
 
-    <span>
-      © <span id="year"></span> KUYAVERGE GRAPHIXS. ALL RIGHTS RESERVED.
-    </span>
 
-    <a href="#home">BACK TO TOP ↑</a>
+  <!-- CONTACT -->
+  <section class="contact section-wrap" id="contact">
 
-  </footer>
+    <div class="eyebrow">HAVE A PROJECT IN MIND? / 07</div>
 
-  <script src="./script.js"></script>
+    <h2>
+      LET'S MAKE<br>
+      <span>IT HAPPEN.</span>
+    </h2>
+
+    <p>
+      Have a question, collaboration idea, or want to see more of my work? Reach out through my social platforms.
+    </p>
+
+    <div class="contact-links">
+      <a href="https://www.facebook.com/lilfckingv11" target="_blank" rel="noopener">
+        FACEBOOK <span>↗</span>
+      </a>
+
+      <a href="https://www.instagram.com/https_verge/" target="_blank" rel="noopener">
+        INSTAGRAM <span>↗</span>
+      </a>
+
+      <a href="mailto:admin.kuyaverge@gmail.com">
+        EMAIL <span>↗</span>
+      </a>
+    </div>
+
+  </section>
+
+</main>
+
+
+<footer class="footer">
+  <a class="brand" href="#home">
+    <span class="brand-mark">KV</span>
+    <span class="brand-name">KUYAVERGE <b>GRAPHIXS</b></span>
+  </a>
+
+  <span>
+    © <span id="year"></span> KUYAVERGE GRAPHIXS. ALL RIGHTS RESERVED.
+  </span>
+
+  <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<script src="./script.js"></script>
 
 </body>
 </html>
