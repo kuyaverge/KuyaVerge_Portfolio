@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="KUYAVERGE GRAPHIXS — Full-stack development, graphic design, and Blender 3D modeling portfolio." />
+  <meta name="theme-color" content="#080b12" />
   <title>KUYAVERGE GRAPHIXS | Personal Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +18,7 @@
 <body>
 
 <header class="site-header">
-  <a class="brand" href="#home">
+  <a class="brand" href="#home" aria-label="KuyaVerge Graphixs home">
     <span class="brand-mark">KV</span>
     <span class="brand-name">KUYAVERGE <b>GRAPHIXS</b></span>
   </a>
@@ -26,11 +27,13 @@
 
   <nav class="nav" id="nav">
     <a class="active" href="#home">Home</a>
+    <a href="#about">About</a>
     <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
     <a href="#portfolio">Projects</a>
+    <a href="#gallery">Gallery</a>
     <a href="#achievements">Achievements</a>
     <a href="#experience">Experience</a>
-    <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -85,7 +88,6 @@
       </div>
     </div>
 
-    <!-- HOME PROFILE IMAGE -->
     <div class="hero-art">
       <div class="profile-glow"></div>
 
@@ -105,12 +107,60 @@
   </section>
 
 
+  <!-- ABOUT -->
+  <section class="about section-wrap" id="about">
+
+    <div class="about-visual">
+      <div class="about-frame">
+        <img
+          src="./img/123.png"
+          alt="KuyaVerge profile photo"
+          class="about-photo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <div class="eyebrow">A LITTLE ABOUT ME / 01</div>
+
+      <h2>
+        IDEAS MADE<br>
+        <span>VISIBLE.</span>
+      </h2>
+
+      <p class="about-lead">
+        I'm a full-stack developer, graphics designer, and 3D modeler using Blender. I'm also a member of Team Hussler Production and the creative mind behind KUYAVERGE GRAPHIXS.
+      </p>
+
+      <p>
+        This portfolio showcases my work in web development, graphic design, layout creation, and 3D modeling. I enjoy combining technology and creativity to turn ideas into meaningful digital experiences and visual designs.
+      </p>
+
+      <div class="skill-list">
+        <span>FULL-STACK DEVELOPMENT</span>
+        <span>GRAPHICS DESIGN</span>
+        <span>3D MODELING (BLENDER)</span>
+        <span>POSTER DESIGN</span>
+        <span>APPAREL</span>
+        <span>LAYOUT</span>
+        <span>MYSQL</span>
+      </div>
+
+      <a class="text-link" href="#contact">
+        LET'S CREATE SOMETHING <span>↗</span>
+      </a>
+    </div>
+
+  </section>
+
+
   <!-- SKILLS -->
   <section class="skills-section section-wrap" id="skills">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">WHAT I DO / 01</div>
+        <div class="eyebrow">WHAT I DO / 02</div>
         <h2>MY <span>SKILLS.</span></h2>
       </div>
       <p>
@@ -196,12 +246,108 @@
   </section>
 
 
-  <!-- PROJECTS / PORTFOLIO -->
+  <!-- TECHNOLOGY STACK -->
+  <section class="tech-section section-wrap" id="technology">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">TOOLS OF THE TRADE / 03</div>
+        <h2>MY TECH <span>STACK.</span></h2>
+      </div>
+      <p>
+        Technologies and creative software I work with across development, design, and 3D modeling.
+      </p>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-item"><span>HTML</span><small>WEB STRUCTURE</small></div>
+      <div class="tech-item"><span>CSS</span><small>WEB STYLING</small></div>
+      <div class="tech-item"><span>JS</span><small>JAVASCRIPT</small></div>
+      <div class="tech-item"><span>FL</span><small>FLUTTER</small></div>
+      <div class="tech-item"><span>CS</span><small>C# / .NET</small></div>
+      <div class="tech-item"><span>SQL</span><small>MYSQL</small></div>
+      <div class="tech-item"><span>PS</span><small>PHOTOSHOP</small></div>
+      <div class="tech-item"><span>CD</span><small>CORELDRAW</small></div>
+      <div class="tech-item"><span>3D</span><small>BLENDER</small></div>
+      <div class="tech-item"><span>GH</span><small>GITHUB</small></div>
+    </div>
+
+  </section>
+
+
+  <!-- SERVICES -->
+  <section class="services-section section-wrap" id="services">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">WHAT I CAN OFFER / 04</div>
+        <h2>MY <span>SERVICES.</span></h2>
+      </div>
+      <p>
+        Creative and technical services for individuals, organizations, and businesses.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <span class="service-index">01 / DESIGN</span>
+        <div class="service-icon">✳</div>
+        <h3>GRAPHIC DESIGN</h3>
+        <p>Visual designs that communicate ideas and help brands stand out.</p>
+        <ul>
+          <li>Poster and promotional designs</li>
+          <li>Branding and visual identity</li>
+          <li>Social media graphics</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <span class="service-index">02 / APPAREL</span>
+        <div class="service-icon">◇</div>
+        <h3>LAYOUT & APPAREL</h3>
+        <p>Creative layouts and apparel concepts for teams, events, and organizations.</p>
+        <ul>
+          <li>Jersey and sportswear layouts</li>
+          <li>T-shirt and polo designs</li>
+          <li>Tarpaulin and print layouts</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <span class="service-index">03 / DEVELOPMENT</span>
+        <div class="service-icon">⌨</div>
+        <h3>WEB DEVELOPMENT</h3>
+        <p>Responsive websites and digital experiences built around project needs.</p>
+        <ul>
+          <li>Portfolio websites</li>
+          <li>Website interfaces</li>
+          <li>Full-stack application projects</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <span class="service-index">04 / 3D</span>
+        <div class="service-icon">▧</div>
+        <h3>BLENDER 3D MODELING</h3>
+        <p>3D concepts and digital objects created through modeling and rendering.</p>
+        <ul>
+          <li>3D object modeling</li>
+          <li>Basic 3D scenes</li>
+          <li>Rendering and presentation</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
   <section class="portfolio section-wrap" id="portfolio">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">SELECTED CREATIONS / 02</div>
+        <div class="eyebrow">SELECTED CREATIONS / 05</div>
         <h2>MY <span>PROJECTS.</span></h2>
       </div>
       <p>
@@ -222,10 +368,9 @@
     <div class="project-grid" id="projectGrid">
 
       <article class="project-card" data-category="poster">
-        <div class="project-art art-poster">
-          <span>KV / 001</span>
-          <strong>MAKE<br>IT<br>LOUD.</strong>
-          <small>POSTER DESIGN</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85" alt="Abstract colorful poster artwork" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -234,13 +379,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary visual reference for bold poster layouts and creative compositions.</p>
       </article>
 
       <article class="project-card" data-category="apparel">
-        <div class="project-art art-shirt">
-          <span>KV / 002</span>
-          <div class="shirt-shape">KV<br><small>GRAPHIXS</small></div>
-          <small>APPAREL DESIGN</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Plain T-shirt product photograph" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -249,13 +394,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary apparel reference for custom shirt graphics and streetwear concepts.</p>
       </article>
 
       <article class="project-card" data-category="apparel">
-        <div class="project-art art-jersey">
-          <span>KV / 003</span>
-          <strong>PLAY<br>WITH<br>PURPOSE</strong>
-          <small>JERSEY DESIGN</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=85" alt="Sports field representing sportswear design" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -264,13 +409,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary reference for team uniforms and sportswear design concepts.</p>
       </article>
 
       <article class="project-card" data-category="branding">
-        <div class="project-art art-brand">
-          <span>KV / 004</span>
-          <strong>YOUR<br>BRAND.<br><i>YOUR</i><br>IDENTITY.</strong>
-          <small>BRAND VISUALS</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1634942536790-2534db4a2b9a?auto=format&fit=crop&w=900&q=85" alt="Graphic design and branding workspace" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -279,13 +424,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary reference for brand identity, logo direction, and visual presentation.</p>
       </article>
 
       <article class="project-card" data-category="print">
-        <div class="project-art art-tarpaulin">
-          <span>KV / 005</span>
-          <strong>BIG<br>IDEAS.<br>BIG<br>IMPACT.</strong>
-          <small>TARPAULIN LAYOUT</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1504270997636-07ddfbd48945?auto=format&fit=crop&w=900&q=85" alt="Printed graphic design materials" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -294,13 +439,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary visual reference for event graphics and large-format print layouts.</p>
       </article>
 
       <article class="project-card" data-category="apparel">
-        <div class="project-art art-polo">
-          <span>KV / 006</span>
-          <strong>DETAILS<br>MAKE THE<br>DIFFERENCE.</strong>
-          <small>POLO / LONG SLEEVE</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85" alt="Clothing and apparel display" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -309,14 +454,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary apparel reference for custom clothing and uniform concepts.</p>
       </article>
 
       <article class="project-card" data-category="3d">
-        <div class="project-art art-3d">
-          <span>KV / 007</span>
-          <div class="blender-symbol">3D</div>
-          <strong>CREATE.<br>MODEL.<br>RENDER.</strong>
-          <small>BLENDER 3D MODELING</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=900&q=85" alt="Abstract digital 3D artwork" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -325,13 +469,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A temporary visual reference for 3D modeling, materials, lighting, and rendering.</p>
       </article>
 
       <article class="project-card" data-category="development">
-        <div class="project-art art-development">
-          <span>KV / 008</span>
-          <strong>BUILD<br>BETTER<br>SYSTEMS.</strong>
-          <small>APPLICATION DEVELOPMENT</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=85" alt="Computer screen displaying programming code" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -340,13 +484,13 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">A sales and inventory application developed as an academic capstone project.</p>
       </article>
 
       <article class="project-card" data-category="development">
-        <div class="project-art art-development">
-          <span>KV / 009</span>
-          <strong>DESIGN.<br>DEVELOP.<br>CREATE.</strong>
-          <small>WEB DEVELOPMENT</small>
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Web development workspace" loading="lazy">
+          <span class="image-label">SAMPLE VISUAL</span>
         </div>
         <div class="project-info">
           <div>
@@ -355,13 +499,94 @@
           </div>
           <span>↗</span>
         </div>
+        <p class="project-description">My personal portfolio website showcasing creative work and development skills.</p>
       </article>
 
     </div>
 
     <p class="portfolio-hint">
-      PROJECT PREVIEWS — ADD YOUR ACTUAL PROJECT IMAGES AND RENDERS TO PERSONALIZE THIS SECTION.
+      SAMPLE PHOTOS ARE TEMPORARY REFERENCES. THEY ARE NOT PRESENTED AS MY ORIGINAL PROJECT WORK.
     </p>
+  </section>
+
+
+  <!-- CREATIVE GALLERY -->
+  <section class="gallery-section section-wrap" id="gallery">
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">VISUAL EXPLORATION / 06</div>
+        <h2>CREATIVE <span>GALLERY.</span></h2>
+      </div>
+      <p>
+        A visual space for graphic design concepts, creative layouts, and 3D modeling references.
+      </p>
+    </div>
+
+    <div class="gallery-subheading">
+      <div>
+        <span class="eyebrow">01 / GRAPHIC DESIGN</span>
+        <h3>GRAPHIC <span>DESIGNS.</span></h3>
+      </div>
+      <p>Temporary visual references. Your original designs can replace these later.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <figure class="gallery-item gallery-tall">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85" alt="Abstract colorful graphic design reference" loading="lazy">
+        <figcaption><strong>Poster Concepts</strong><span>Graphic Design</span></figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1634942536790-2534db4a2b9a?auto=format&fit=crop&w=900&q=85" alt="Creative branding reference" loading="lazy">
+        <figcaption><strong>Brand Identity</strong><span>Branding</span></figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="T-shirt design reference" loading="lazy">
+        <figcaption><strong>Apparel Graphics</strong><span>Apparel Design</span></figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1504270997636-07ddfbd48945?auto=format&fit=crop&w=900&q=85" alt="Print design reference" loading="lazy">
+        <figcaption><strong>Print Layouts</strong><span>Layout Design</span></figcaption>
+      </figure>
+
+    </div>
+
+
+    <div class="gallery-subheading gallery-subheading-3d">
+      <div>
+        <span class="eyebrow">02 / BLENDER</span>
+        <h3>3D MODELING <span>& RENDERS.</span></h3>
+      </div>
+      <p>A space for future Blender models, scenes, and rendering projects.</p>
+    </div>
+
+    <div class="gallery-grid gallery-grid-3d">
+
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=900&q=85" alt="Abstract digital 3D artwork reference" loading="lazy">
+        <figcaption><strong>3D Art Concept</strong><span>3D Modeling</span></figcaption>
+      </figure>
+
+      <figure class="gallery-item gallery-tall">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=85" alt="Abstract digital 3D render reference" loading="lazy">
+        <figcaption><strong>Digital Renders</strong><span>Rendering</span></figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1634986666676-ec8fd927c23d?auto=format&fit=crop&w=900&q=85" alt="Abstract 3D visual reference" loading="lazy">
+        <figcaption><strong>Creative Objects</strong><span>3D Creation</span></figcaption>
+      </figure>
+
+    </div>
+
+    <p class="portfolio-hint">
+      THESE GALLERY IMAGES ARE TEMPORARY STOCK REFERENCES. REPLACE THEM WITH YOUR OWN DESIGNS AND BLENDER RENDERS.
+    </p>
+
   </section>
 
 
@@ -370,7 +595,7 @@
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">MILESTONES / 03</div>
+        <div class="eyebrow">MILESTONES / 07</div>
         <h2>MY <span>ACHIEVEMENTS.</span></h2>
       </div>
       <p>
@@ -409,7 +634,7 @@
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">MY JOURNEY / 04</div>
+        <div class="eyebrow">MY JOURNEY / 08</div>
         <h2>MY <span>EXPERIENCE.</span></h2>
       </div>
       <p>
@@ -447,50 +672,54 @@
   </section>
 
 
-  <!-- ABOUT -->
-  <section class="about section-wrap" id="about">
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section section-wrap" id="testimonials">
 
-    <div class="about-visual">
-      <div class="about-frame">
-        <img
-          src="./img/123.png"
-          alt="KuyaVerge Profile Photo"
-          class="about-photo"
-          loading="lazy"
-        />
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">FEEDBACK / 09</div>
+        <h2>CLIENT <span>FEEDBACK.</span></h2>
       </div>
-    </div>
-
-    <div class="about-copy">
-      <div class="eyebrow">A LITTLE ABOUT ME / 05</div>
-
-      <h2>
-        IDEAS MADE<br>
-        <span>VISIBLE.</span>
-      </h2>
-
-      <p class="about-lead">
-        I'm a full-stack developer, graphics designer, and 3D modeler using Blender. I'm also a member of Team Hussler Production and the creative mind behind KUYAVERGE GRAPHIXS.
-      </p>
-
       <p>
-        This portfolio showcases my work in web development, graphic design, layout creation, and 3D modeling. I enjoy combining technology and creativity to turn ideas into meaningful digital experiences and visual designs.
+        A space for feedback from clients, collaborators, and people I've worked with.
       </p>
-
-      <div class="skill-list">
-        <span>FULL-STACK DEVELOPMENT</span>
-        <span>GRAPHICS DESIGN</span>
-        <span>3D MODELING (BLENDER)</span>
-        <span>POSTER DESIGN</span>
-        <span>APPAREL</span>
-        <span>LAYOUT</span>
-        <span>MYSQL</span>
-      </div>
-
-      <a class="text-link" href="#contact">
-        LET'S CREATE SOMETHING <span>↗</span>
-      </a>
     </div>
+
+    <div class="testimonials-grid">
+
+      <article class="testimonial-card">
+        <div class="testimonial-quote">“</div>
+        <p class="testimonial-placeholder">
+          Your feedback can be featured here. Add a real comment from a client or collaborator.
+        </p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">01</div>
+          <div>
+            <strong>CLIENT FEEDBACK</strong>
+            <span>NAME / ORGANIZATION</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="testimonial-quote">“</div>
+        <p class="testimonial-placeholder">
+          Share what someone appreciated about your design, development, or creative work.
+        </p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">02</div>
+          <div>
+            <strong>COLLABORATOR FEEDBACK</strong>
+            <span>NAME / ORGANIZATION</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="portfolio-hint">
+      TESTIMONIAL PLACEHOLDERS — REPLACE WITH REAL FEEDBACK BEFORE PUBLISHING.
+    </p>
 
   </section>
 
@@ -498,7 +727,7 @@
   <!-- CV DOWNLOAD -->
   <section class="cv-section section-wrap">
     <div>
-      <div class="eyebrow">MY RESUME / 06</div>
+      <div class="eyebrow">MY RESUME / 10</div>
       <h2>WANT TO KNOW <span>MORE?</span></h2>
       <p>Download my CV to learn more about my skills, experience, and achievements.</p>
     </div>
@@ -512,29 +741,92 @@
   <!-- CONTACT -->
   <section class="contact section-wrap" id="contact">
 
-    <div class="eyebrow">HAVE A PROJECT IN MIND? / 07</div>
+    <div class="contact-layout">
 
-    <h2>
-      LET'S MAKE<br>
-      <span>IT HAPPEN.</span>
-    </h2>
+      <div class="contact-copy">
+        <div class="eyebrow">HAVE A PROJECT IN MIND? / 11</div>
 
-    <p>
-      Have a question, collaboration idea, or want to see more of my work? Reach out through my social platforms.
-    </p>
+        <h2>
+          LET'S MAKE<br>
+          <span>IT HAPPEN.</span>
+        </h2>
 
-    <div class="contact-links">
-      <a href="https://www.facebook.com/lilfckingv11" target="_blank" rel="noopener">
-        FACEBOOK <span>↗</span>
-      </a>
+        <p>
+          Have a question, collaboration idea, or want to see more of my work? Send me a message or reach out through my social platforms.
+        </p>
 
-      <a href="https://www.instagram.com/https_verge/" target="_blank" rel="noopener">
-        INSTAGRAM <span>↗</span>
-      </a>
+        <div class="contact-links">
+          <a href="https://www.facebook.com/lilfckingv11" target="_blank" rel="noopener">
+            FACEBOOK <span>↗</span>
+          </a>
 
-      <a href="mailto:admin.kuyaverge@gmail.com">
-        EMAIL <span>↗</span>
-      </a>
+          <a href="https://www.instagram.com/https_verge/" target="_blank" rel="noopener">
+            INSTAGRAM <span>↗</span>
+          </a>
+
+          <a href="mailto:admin.kuyaverge@gmail.com">
+            EMAIL <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+        <div class="form-heading">
+          <span class="eyebrow">SEND A MESSAGE</span>
+          <h3>LET'S TALK.</h3>
+        </div>
+
+        <label for="contactName">YOUR NAME</label>
+        <input
+          type="text"
+          id="contactName"
+          name="name"
+          placeholder="Enter your name"
+          autocomplete="name"
+          required
+        >
+
+        <label for="contactEmail">EMAIL ADDRESS</label>
+        <input
+          type="email"
+          id="contactEmail"
+          name="email"
+          placeholder="Enter your email"
+          autocomplete="email"
+          required
+        >
+
+        <label for="contactSubject">SUBJECT</label>
+        <input
+          type="text"
+          id="contactSubject"
+          name="subject"
+          placeholder="What is your message about?"
+          required
+        >
+
+        <label for="contactMessage">YOUR MESSAGE</label>
+        <textarea
+          id="contactMessage"
+          name="message"
+          rows="5"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+
+        <button class="button button-primary contact-submit" type="submit">
+          SEND MESSAGE <span>↗</span>
+        </button>
+
+        <p class="form-note">
+          The form needs a Formspree form ID before messages can be delivered.
+        </p>
+
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+
+      </form>
+
     </div>
 
   </section>
@@ -542,6 +834,7 @@
 </main>
 
 
+<!-- FOOTER -->
 <footer class="footer">
   <a class="brand" href="#home">
     <span class="brand-mark">KV</span>
