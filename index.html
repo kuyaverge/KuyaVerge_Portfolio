@@ -17,8 +17,16 @@
 
   <link rel="stylesheet" href="./styles.css" />
 
-  <!-- HOMEPAGE ROLE CARDS DESIGN -->
   <style>
+    .hero {
+      justify-content: flex-start;
+    }
+
+    .hero-copy {
+      max-width: 850px;
+      width: 100%;
+    }
+
     .hero-meta {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -39,9 +47,7 @@
       background: linear-gradient(145deg, #111d30, #0b1220);
       border: 1px solid rgba(57, 132, 255, 0.22);
       border-radius: 12px;
-      transition: transform 0.3s ease,
-                  border-color 0.3s ease,
-                  box-shadow 0.3s ease;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
     }
 
     .role-card::before {
@@ -109,6 +115,16 @@
       font-size: 10px;
       font-weight: 600;
       letter-spacing: 1px;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        justify-content: center;
+      }
+
+      .hero-copy {
+        max-width: 100%;
+      }
     }
 
     @media (max-width: 650px) {
@@ -205,9 +221,7 @@
         <a class="text-link" href="./Vergil_Donaire_Resume.pdf" download>DOWNLOAD MY CV <span>↓</span></a>
       </div>
 
-      <!-- CREATIVE ROLE CARDS -->
       <div class="hero-meta">
-
         <div class="role-card">
           <span class="role-number">01 / DIGITAL</span>
           <strong>DEVELOPER<span>.</span></strong>
@@ -231,18 +245,6 @@
           <strong>3D MODELER<span>.</span></strong>
           <small>CREATING 3D MODELS</small>
         </div>
-
-      </div>
-    </div>
-
-    <div class="hero-art">
-      <div class="profile-glow"></div>
-      <div class="profile-image-frame">
-        <img src="./img/123.png" alt="KuyaVerge portrait" />
-      </div>
-      <div class="profile-caption">
-        <span>KUYAVERGE GRAPHIXS</span>
-        <strong>CREATIVE MIND. DIGITAL BUILDER.</strong>
       </div>
     </div>
 
@@ -253,7 +255,7 @@
   <section class="about section-wrap" id="about">
     <div class="about-visual">
       <div class="about-frame">
-        <img src="./img/123.png" alt="KuyaVerge profile photo" class="about-photo" loading="lazy" />
+        <img src="./img/gil.jpg" alt="KuyaVerge profile photo" class="about-photo" loading="lazy" />
       </div>
     </div>
 
@@ -471,7 +473,6 @@
 
     <div class="project-grid" id="projectGrid">
 
-      <!-- POSTER DESIGN -->
       <article class="project-card" data-category="poster">
         <div class="project-image">
           <img src="./img/CLARKSON1.jpg" alt="Poster design featuring Clarkson" loading="lazy">
@@ -486,7 +487,6 @@
         <p class="project-description">A creative poster design showcasing graphic composition and visual styling.</p>
       </article>
 
-      <!-- TEAM JERSEY CONCEPT -->
       <article class="project-card" data-category="apparel">
         <div class="project-image">
           <img src="./img/jersey2.jpg" alt="Team Jersey Concept" loading="lazy">
@@ -501,7 +501,6 @@
         <p class="project-description">A custom team jersey concept featuring apparel layout and sportswear design.</p>
       </article>
 
-      <!-- NBA 2K MODDING -->
       <article class="project-card" data-category="nba2k">
         <div class="project-image">
           <img src="./img/1234.png" alt="NBA 2K modding project showcase" loading="lazy">
@@ -519,7 +518,6 @@
         </p>
       </article>
 
-      <!-- INVENTORY MANAGEMENT SYSTEM -->
       <article class="project-card" data-category="development">
         <div class="project-image">
           <img src="./img/SIMS.jpg" alt="Inventory Management System" loading="lazy">
@@ -536,7 +534,6 @@
         </p>
       </article>
 
-      <!-- KUYAVERGE GRAPHIXS PORTFOLIO -->
       <article class="project-card" data-category="development">
         <div class="project-image">
           <img src="./img/portfolio.png" alt="KuyaVerge Graphixs portfolio website" loading="lazy">
